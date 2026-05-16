@@ -1,0 +1,27 @@
+# FaceProtect (Phase 3) - pinned for reproducible installs
+# Target Python: 3.10 (CPU-friendly)
+# Note: This project uses scientific/ML wheels that vary by platform.
+# Recommended: use Docker (provided) for best cross-machine reliability.
+
+# Core numeric stack
+numpy==2.3.2
+pandas==2.2.2
+scikit-learn==1.5.1
+matplotlib==3.9.0
+pyyaml==6.0.2
+tqdm==4.66.4
+
+# CV / image processing
+opencv-python==4.10.0.84
+
+# ML / vision (CPU)
+torch==2.3.1+cpu
+torchvision==0.18.1+cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Face embedding models
+facenet-pytorch==2.6.0
+deepface==0.0.90
+insightface==0.7.3
+
+
